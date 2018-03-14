@@ -22,7 +22,8 @@ The gameplay consist of three main objects which consist of the bricks, a ball a
 ***
 
 #Game screens and flow
-
+![](wiki/Flow.jpg)
+The game follows a fairly simple Flow. First, the main menu is shown, from where the user can select to start the game or exit the game or view the high scores. If the user start the gameplay, the game keeps record of the high score, and send the score back to the "High score".
 
 
 ***
