@@ -34,7 +34,7 @@ The game follows a fairly simple Flow. First, the main menu is shown, from where
  The Game itself is based on a very simple concept. The main page is not really professional, and all of the text is scattered there is no sequence to it it barely visible and makes it hard to navigate. Once you start the game in the initial stages it is very hard to play as the ball is too close to the bricks. The Colours of the tiles are very bright. There is no sound to the game. While you are playing the game, you do not have an option to pause the game.  The game also displays the Memory Usage and Angle which makes the game look very congested at the top and during our iteration we are planning to remove that.
 The game also need a Pause button which could be used to pause or exit the game. There are minor issues with the Physics the ball moves randomly when it hits a certain area of the brick. The game in complete is 4 Levels.
 
-![](UI1.jpg)
+![](UI1.png)
 
 
 ***
