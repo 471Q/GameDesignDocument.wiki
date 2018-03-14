@@ -36,6 +36,7 @@ The game also need a Pause button which could be used to pause or exit the game.
 
 
 ![](UI1.jpg)
+![](wiki/UI2.jpg)
 ***
 
 #Gameplay
