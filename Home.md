@@ -15,6 +15,8 @@ Title:
 ***
 
 #Overview of the gameplay
+
+
 The gameplay consist of three main objects which consist of the bricks, a ball and a paddle. This game is intended to be played on platforms such as PC or Mac. In this game the player will have a set of bricks in various colors (blue, yellow, green, red, prink) on the top of the screen and a grey ball will be placed on a paddle consisting the same color as the ball on the lower portion of the screen. The goal of this game is to use the ball to try to chip away the bricks located on the higher proportion of the screen.The game doesn't currently have audio styles implemented to it.
 
 ***
