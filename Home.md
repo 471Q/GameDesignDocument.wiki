@@ -46,3 +46,5 @@ The game play is based on the classic 2000 arcade game Breakout. The first level
 ***
 #Assets
 
+* hitting, gameplay sounds.
+* background picture for menu, gameplay picture,(if we use an image as the background of the game).
