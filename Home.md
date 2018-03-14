@@ -35,7 +35,8 @@ The game follows a fairly simple Flow. First, the main menu is shown, from where
 The game also need a Pause button which could be used to pause or exit the game. There are minor issues with the Physics the ball moves randomly when it hits a certain area of the brick. The game in complete is 4 Levels.
 
 ![](UI1.png)
-
+![](UI2.png)
+![](wiki/Flow.jpg)
 
 ***
 
