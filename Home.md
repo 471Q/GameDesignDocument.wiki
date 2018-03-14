@@ -1,6 +1,6 @@
 #Team and Title Details
 
-
+![](wiki/red.jpg)
 
 
 ***
