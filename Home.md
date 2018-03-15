@@ -41,8 +41,8 @@ The game also need a Pause button which could be used to pause or exit the game.
 
 #Gameplay
 
-The game play is based on the classic 2000 arcade game Breakout. The first level starts with an array of bricks (with different colors) towards the top of the widow and a paddle and ball at the bottom. When the player inputs a left click, the ball will be launched from the paddle into the bricks. If the ball hits a brick, the brick will disappear and the player score will increase. Additionally the angle at which the ball will rebound off of surfaces as well as it's speed is determined by the angle of impact on the surface. Lastly the player will lose if they allow the ball to touch the bottom of the window four times. The player can prevent the ball from hitting the bottom of the screen by moving the paddle with their mouse to block the ball and rebound it upwards. If the player succeeds in getting rid of all the bricks, the player will be advanced to another level in which the boxes are ordered differently. There are four levels in total, increasing in difficulty.
-
+The game play is based on the classic 2000 arcade game Breakout. The first level starts with an array of bricks (with different colors) towards the top of the widow and a paddle and ball at the bottom. When the player inputs a left click, the ball will be launched from the paddle into the bricks. If the ball hits a brick, the brick will disappear and the player score will increase. Additionally the angle at which the ball will rebound off of surfaces as well as it's speed is determined by the angle of impact on the surface. Lastly the player will lose if they allow the ball to touch the bottom of the window four times. The player can prevent the ball from hitting the bottom of the screen by moving the paddle with their mouse to block the ball and rebound it upwards. If the player succeeds in getting rid of all the bricks, the player will be advanced to another level in which the boxes are ordered differently. There are four levels in total, increasing in difficulty. Below is an image showing the four levels in the game.
+![](wiki/DXBallLevels.jpg)
 
 ***
 #Assets
