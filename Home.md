@@ -1,5 +1,6 @@
 #Team and Title Details
 
+Team 2 (Wednesday tutorial)
 ![](wiki/red.jpg)
 
 Members:
