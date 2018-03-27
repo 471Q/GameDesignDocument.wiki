@@ -57,3 +57,9 @@ The game play is based on the classic 2000 arcade game Breakout. The first level
 
 * hitting, gameplay sounds.
 * background picture for menu, gameplay picture,(if we use an image as the background of the game).
+
+***
+#Functional Issues
+* No pause function
+* High score can't be stored
+* There are hit-box issues during gameplay with the paddle and the brick
