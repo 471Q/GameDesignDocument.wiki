@@ -63,6 +63,8 @@ The game play is based on the classic 2000 arcade game Breakout. The first level
 * No pause function
 * High score can't be stored
 * There are hit-box issues during gameplay with the paddle and the brick
+     * The ball sometimes goes through the brick after breaking it
+     * The ball sometimes bounces off of circles at unequal angles
 
 ***
 #Bug Fixes
