@@ -63,3 +63,13 @@ The game play is based on the classic 2000 arcade game Breakout. The first level
 * No pause function
 * High score can't be stored
 * There are hit-box issues during gameplay with the paddle and the brick
+
+***
+#Bug Fixes
+
+1.On the game menu once the player clicks on “High Scores” the button is unresponsive, since there is so feedback returned the game stays on the menu without showing the high scores.
+
+2.During game play when the ball hits the paddles, the ball gets stuck inside the paddle and bounces several times within the paddle before leaving the paddle as shown in the image below.
+
+3.The ball doesn’t successful make contact with the paddle, but non-the less bounce back off in close proximity to the paddle.
+
